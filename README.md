@@ -46,6 +46,7 @@ https://github.com/user-attachments/assets/82c14389-410e-4913-87e3-7ee4d2ee09b9
 
 🛡 Интерфейс администратора
 https://github.com/user-attachments/assets/3e224a6e-1184-490c-a567-dfa9e0e16737
+
 (Есл не открываеться можете посмотреть в папке под названием "Screen_rabota_bot")
 
 🧩 Таблица команд
